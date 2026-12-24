@@ -97,11 +97,37 @@
             margin-bottom: 1rem;
         }
         .action-box {
-            background: #f8fafc;
-            border-left: 4px solid #2563eb;
-            padding: 1.1rem 1.35rem;
-            border-radius: 0 10px 10px 0;
-            margin: 1.2rem 0;
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 1.4rem 1.5rem;
+            margin: 1.25rem 0;
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+        }
+        .action-box h3 {
+            margin-top: 0;
+            color: #0f172a;
+        }
+        .delete-btn {
+            display: inline-block;
+            margin: 0.5rem 0 0.9rem;
+            padding: 11px 22px;
+            background: #2563eb;
+            color: #ffffff !important;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.94rem;
+            text-decoration: none !important;
+            transition: background 0.2s ease;
+        }
+        .delete-btn:hover {
+            background: #1d4ed8;
+            text-decoration: none !important;
+        }
+        .action-note {
+            font-size: 0.88rem;
+            color: #64748b;
+            margin-bottom: 0;
         }
         .contact-box {
             background: #ffffff;
@@ -127,6 +153,7 @@
             border-radius: 4px;
             font-size: 0.88rem;
             color: #0f172a;
+            word-break: break-word;
         }
         @media (max-width: 600px) {
             body {
@@ -134,6 +161,10 @@
             }
             h1 {
                 font-size: 1.8rem;
+            }
+            .delete-btn {
+                display: block;
+                text-align: center;
             }
         }
     </style>
@@ -191,17 +222,17 @@
     <p>Our website, web-based mini-games, and embedded views may use browser cookies, local storage, or Android SharedPreferences to preserve session state, remember preferences, enforce anti-spam cooldown timers, and support basic analytics. You can manage or clear cookies and app storage through your browser or device settings.</p>
 
     <h2 id="account-deletion">5. Data Retention and Account Deletion Policy</h2>
-    <p>In accordance with Google Play's Account Deletion Requirement, users of any Razlax Technologies app with account login can request permanent deletion of their account and associated personal data at any time—without needing to keep the app installed.</p>
+    <p>In accordance with Google Play's Account Deletion Requirement, users of any Razlax Technologies app with account login can request permanent deletion of their account and associated personal data at any time—without needing to keep the app installed. You can also view full deletion instructions on our dedicated <a href="account-deletion.html">Account & Data Deletion page</a>.</p>
 
     <div class="action-box">
-        <h3>How to Request Account & Data Deletion</h3>
-        <p>Submit a deletion request directly from your registered account email address:</p>
-        <ol>
-            <li>Send an email from the Google/email account linked to the app to: <a href="mailto:support@razlaxtechnologies.in?subject=Account%20Deletion%20Request&body=Hello%20Razlax%20Technologies%20Support%2C%0A%0APlease%20delete%20my%20account%20and%20associated%20data.%0A%0AApp%20Name%3A%20%0ARegistered%20Email%3A%20%0AApp%20ID%20%2F%20UID%20(if%20available)%3A%20"><strong>support@razlaxtechnologies.in</strong></a></li>
-            <li>Use the Subject line: <code>Account Deletion Request – [App Name]</code></li>
-            <li>Include the <strong>App Name</strong>, your <strong>registered email address</strong>, and your in-app <strong>App ID / User ID (UID)</strong> if available.</li>
-        </ol>
-        <p>After ownership verification, your request is generally processed within <strong>7 business days</strong> (and typically no later than 30 calendar days across active systems). Account deletion is permanent and forfeits any remaining virtual balances or pending unverified rewards.</p>
+        <h3>Request Account & Data Deletion</h3>
+        <p>You can delete your account for <strong>any Razlax Technologies app</strong> by sending a quick email from your registered account address:</p>
+
+        <a class="delete-btn" href="mailto:support@razlaxtechnologies.in?subject=Account%20Deletion%20Request&body=Hello%20Razlax%20Technologies%20Support%2C%0A%0APlease%20permanently%20delete%20my%20account%20and%20associated%20data.%0A%0AAssociated%20app%3A%20%0ARegistered%20email%3A%20%0AUser%20ID%20%2F%20Player%20ID%20(optional)%3A%20">Send Account Deletion Email</a>
+
+        <p style="margin-top: 0.4rem; margin-bottom: 0.6rem;">Or email <a href="mailto:support@razlaxtechnologies.in"><strong>support@razlaxtechnologies.in</strong></a> directly with the subject <strong>Account Deletion Request</strong> and mention which app account you want removed (along with your User ID / Player ID if available).</p>
+
+        <p class="action-note">After ownership verification, requests are generally processed within <strong>7 business days</strong> (and typically no later than 30 calendar days across active systems). Account deletion is permanent and forfeits any remaining virtual balances or pending unverified rewards.</p>
     </div>
 
     <h3>What Data Is Deleted</h3>
@@ -215,7 +246,7 @@
     <p>Certain historical payout or transaction logs (such as completed voucher/UPI fulfillment records) and anti-fraud audit logs may be retained for up to <strong>90 days</strong>—or longer only where required for tax, statutory, dispute resolution, or anti-fraud obligations—after which they are removed from active databases.</p>
 
     <h3>Apps Without User Accounts</h3>
-    <p>For standalone utility tools or casual games that do not offer account sign-in, we do not maintain an account profile for you. You can clear local app data anytime via <strong>Android Settings → Apps → [App Name] → Storage → Clear Data</strong> or by uninstalling the app.</p>
+    <p>For standalone utility tools or casual games that do not offer account sign-in, we do not maintain an account profile for you. You can clear local app data anytime via <strong>Android Settings → Apps → the relevant app → Storage → Clear Data</strong> or by uninstalling the app.</p>
 
     <h2>6. Security Safeguards & International Processing</h2>
     <p>We use reasonable technical and organizational safeguards, including HTTPS / TLS encryption, to protect data transmitted between our apps and backend services. However, no electronic storage or transmission method is completely immune from risk. While Razlax Technologies operates from India, some cloud, analytics, ad, and offerwall partners process data on servers outside India (for example, in Singapore, the United States, or other regions where they operate).</p>
@@ -248,7 +279,7 @@
     <div class="page-footer">
         © 2026 Razlax Technologies  · 
         <a href="terms.html">Terms of Use</a>  · 
-        <a href="#account-deletion">Account Deletion</a>  · 
+        <a href="account-deletion.html">Account Deletion</a>  · 
         <a href="index.html">Home</a>
     </div>
 </body>
